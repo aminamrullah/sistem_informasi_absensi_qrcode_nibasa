@@ -1,0 +1,21 @@
+kode_anak,jenis_kelamin,usia_bulan,kelompok_usia,paket_layanan,domisili_kecamatan,pekerjaan_ortu,jam_jemput_rata_rata,kehadiran_persen,berat_badan_kg,tinggi_badan_cm,status_gizi,retensi_lanjut
+ANK-2026-001,L,28,toddler,fullday,Karang Tengah,Karyawan Swasta,16.9,96,11.6,84.2,gizi_baik,Ya
+ANK-2026-002,P,18,toddler,fullday,Karang Tengah,Karyawan Swasta,17.0,94,8.9,72.7,gizi_baik,Ya
+ANK-2026-003,L,38,playgroup,reguler,Ciledug,Pegawai Negeri,15.2,92,14.5,95.7,gizi_baik,Ya
+ANK-2026-004,P,10,bayi,halfday,Larangan,Karyawan Swasta,12.5,88,6.5,63.5,gizi_baik,Tidak
+ANK-2026-005,L,45,playgroup,fullday,Cipondoh,Pegawai Negeri,16.8,95,16.2,103.8,gizi_baik,Ya
+ANK-2026-006,P,30,toddler,fullday,Karang Tengah,Karyawan Swasta,17.1,98,12.2,86.5,gizi_baik,Ya
+ANK-2026-007,L,22,toddler,reguler,Pondok Aren,Pegawai Negeri,15.3,90,9.8,77.3,gizi_baik,Ya
+ANK-2026-008,P,52,tk,fullday,Ciledug,Karyawan Swasta,16.9,85,18.4,111.8,gizi_baik,Ya
+ANK-2026-009,L,14,toddler,halfday,Karang Tengah,Pegawai Negeri,12.6,82,7.6,68.1,gizi_kurang,Tidak
+ANK-2026-010,P,33,toddler,fullday,Cipondoh,Karyawan Swasta,17.0,95,12.7,90.0,gizi_baik,Ya
+ANK-2026-011,L,25,toddler,reguler,Larangan,Pegawai Negeri,15.1,91,10.9,80.8,gizi_baik,Ya
+ANK-2026-012,P,8,bayi,halfday,Karang Tengah,Karyawan Swasta,12.4,86,6.0,61.2,gizi_baik,Tidak
+ANK-2026-013,L,42,playgroup,fullday,Pondok Aren,Pegawai Negeri,16.8,97,15.4,100.3,gizi_baik,Ya
+ANK-2026-014,P,20,toddler,fullday,Ciledug,Karyawan Swasta,17.2,93,9.5,75.0,gizi_baik,Ya
+ANK-2026-015,L,50,tk,reguler,Karang Tengah,Pegawai Negeri,15.0,94,17.3,109.5,gizi_baik,Ya
+ANK-2026-016,P,26,toddler,fullday,Karang Tengah,Wirausaha,16.9,92,11.1,82.0,gizi_baik,Ya
+ANK-2026-017,L,16,toddler,halfday,Ciledug,Wirausaha,12.5,84,8.0,70.2,gizi_kurang,Tidak
+ANK-2026-018,P,36,playgroup,fullday,Karang Tengah,Karyawan Swasta,17.0,96,13.6,93.4,gizi_baik,Ya
+ANK-2026-019,L,40,playgroup,reguler,Cipondoh,Pegawai Negeri,15.2,91,14.8,98.0,gizi_baik,Ya
+ANK-2026-020,P,29,toddler,fullday,Larangan,Karyawan Swasta,17.1,95,11.8,85.4,gizi_baik,Ya
